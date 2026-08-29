@@ -136,6 +136,6 @@ Can be used as long the **Hangar** or **Gameplay** scripts are active.
 
 ### Notes
 
-- **This function is very unstable and can potentially lead to game and emulator crashes!.** When the screen projection is being distorted towards a "pincushion" effect, the performance will drop as more objects and particles are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
+- **This function is very unstable and can potentially lead to game and emulator crashes!.** When the screen projection is being distorted towards a "pincushion" effect, the performance will drop as more objects and particles are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** is active, as well if LoD-increasing cheats in the PNACH file provided are also active.
 
 ****
