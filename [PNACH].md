@@ -4,7 +4,7 @@
 
 Needed for the **GAMEPLAY** script camera in order to enable the freecam during missions.
 
-Enabling this cheat will cause the camera to clip below the runway or landing area when taking off and skipping the sequence.
+This cheat will cause the camera to clip into surfaces when flying near or standing on them.
 
 ### Remove Player's aircraft dynamic shadow
 
