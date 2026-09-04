@@ -24,9 +24,11 @@ Click on the **Force VS MODE as single player missions** script then enter a VS 
 
 - You will be sent to the FREE MISSION select mode once you quit the mission.
 
-- As the name implies, this script will only work with VS MODE missions.
-
 - The script will skip VS MODE missions 5, 7 and 8, since they are one-on-one stages without enemies other than the second Player.
+
+- Some of the VS MODE missions cannot be cleared, as enemies will keep spawning repeatedly.
+
+- As the name implies, this script will only work with VS MODE missions.
 
 ****
 
@@ -48,7 +50,7 @@ Click on the **Force VS MODE for non-2P missions** script then head over to the 
 
 - The "Broken Arrows" mission is the only mission that can be played as CO-OP.
 
-- As the name implies, this script will not with VS MODE missions.
+- As the name implies, this script will not work with VS MODE missions.
 
 There might be other issues and potential glitches that have yet to be discovered, as the single player missions were not designed to be played in VS MODE.
 
