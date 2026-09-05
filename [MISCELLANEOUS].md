@@ -26,7 +26,7 @@ Click on the **Force VS MODE as single player missions** script then enter a VS 
 
 - The script will skip VS MODE missions 5, 7 and 8, since they are one-on-one stages without enemies other than the second Player.
 
-- Some of the VS MODE missions cannot be cleared, as enemies will keep spawning repeatedly.
+- Some of the VS MODE missions cannot be cleared, as enemies will keep spawning repeatedly and lack any other clear conditions besides the mission timer running out.
 
 - As the name implies, this script will only work with VS MODE missions.
 
