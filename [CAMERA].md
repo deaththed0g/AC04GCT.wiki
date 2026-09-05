@@ -92,6 +92,8 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 - Due to the size of some entities the camera might clip inside them. Zoom the camera out to get a better view.
 
+- The jet noises of your or NPC aircraft will still play after activating this script.
+
 ****
 
 ## Adjust third person camera distance
