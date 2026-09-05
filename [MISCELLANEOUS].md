@@ -36,15 +36,16 @@ Click on the **Force VS MODE as single player missions** script then enter a VS 
 
 ### Activation
 
-Click on the **Force VS MODE for non-2P missions** script then head over to the VS MODE menu. Select the aircraft and Special Weapon (SpW) you and your rival will use. You'll see that the [SELECT MISSION] script will also activate. Before starting the mission, type the value of the stage you want to play in the "Type the mission's ID" field, then begin the battle. If everything went correctly, you will begin the chosen mission in 2P mode.
+Click on the **Force VS MODE for non-2P missions** script then head over to the VS MODE menu. Select the aircraft and Special Weapon (SpW) you and your rival will use.
+You'll see that the [SELECT MISSION] script will also activate. Before starting the mission, type the value of the stage you want to play in the "Type the mission's ID" field, then begin the battle. If everything went correctly, you will begin the chosen mission in 2P mode.
 
 ### Issues
 
 - Missions that have objective updates can be only played up to said update, which then the mission will be flagged as complete. An example of this, you will not be able to face (or fight along) Yellow Squadron after destroying all turrets in the "Megalith Offensive" mission.
 
-- Starting player placement, while fixed, will not the same for all stages. Sometimes both player will spawn facing each other at a fixed distance, sometimes they will spawn next to each other.
+- Starting player placement, while fixed, will not be the same for all stages. Sometimes both players will spawn facing each other at a fixed distance, or next to each other, also at a fixed distance.
 
-- RTB lines are not functional in this mode, so be careful from exiting the combat area. If you exit it, Player Two can only skip the replay section and restart the mission. The inverse is also true.
+- RTB lines are not functional in this mode, so be careful from exiting the combat area. If any of the players cross the outline of combat area, the winning player will be the only able to skip and either restart or exit the mission
 
 - Radio comms will not play.
 
