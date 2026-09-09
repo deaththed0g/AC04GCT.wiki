@@ -2,15 +2,15 @@
 
 ### Activation
 
-Click on the **Force FREE FLIGHT mode for non-campaign missions** script. If you are outside of a mission, the script will take effect once you enter one. If you are already in one, the script will restart the mission twice then begin in this mode.
+Click on the **Force FREE FLIGHT mode for non-campaign missions** script. If you are outside of a mission, the script will take effect once you enter one. If you are already in one, you'll need to exit then re-enter the same mission with the script active so it can work.
 
 ### Issues
 
 - You will be sent to the FREE MISSION select mode once you quit.
 
-- As the name implies, this script will not work with the main campaign missions.
-
 - The script will skip VS MODE missions 5, 7 and 8, since FREE FLIGHT mode for them are already available in the FREE MISSION mode menu.
+
+- As the name implies, this script will not work with the main campaign missions.
 
 ****
 
@@ -18,13 +18,13 @@ Click on the **Force FREE FLIGHT mode for non-campaign missions** script. If you
 
 ### Activation
 
-Click on the **Force VS MODE as single player missions** script then enter a VS MODE mission. The script will take effect once you enter one. If you are already in one, exit the mission then re-enter it.
+Click on the **Force VS MODE as single player missions** script then enter a VS MODE mission. If you are already in one, you'll need to exit then re-enter the same mission with the script active so it can work.
 
 ### Issues
 
 - You will be sent to the FREE MISSION select mode once you quit the mission.
 
-- The script will skip VS MODE missions 5, 7 and 8, since they are one-on-one stages without enemies other than the second Player.
+- The script will not work with VS MODE missions 5, 7 and 8, since they are one-on-one stages without enemies other than the second Player.
 
 - Some of the VS MODE missions cannot be cleared, as enemies will keep spawning repeatedly and lack any other clear conditions besides the mission timer running out.
 
@@ -50,6 +50,10 @@ You'll see that the [SELECT MISSION] script will also activate. Before starting 
 - Radio comms will not play.
 
 - The "Broken Arrows" mission is the only mission that can be played as CO-OP.
+
+- While the script will still work even if you don't start the chosen mission in the VS MODE menu, you'll need to go said menu if you want the second player to be able to select an aircraft and SpW.
+
+- You will be sent to the FREE MISSION select mode once you quit.
 
 - As the name implies, this script will not work with VS MODE missions.
 
@@ -171,7 +175,7 @@ Here's the stage/mission list and their IDs:
 |98| Escort (ISAF carrier)
 |99| Breaking Arrows (ISAF carrier)
 
-### Notes
+### Issues
 
 - Enabling this script might affect the main campaign's story order.
 
@@ -188,4 +192,3 @@ Here's the stage/mission list and their IDs:
 - [3] Pressing the START button multiple times to skip the cutscene might send you to a "playable" version of said cutscene.
 
 - Missions that are unused, used for cutscenes (i.e Megalith's opening) and landing/take-off stages will have their radar graphics corrupted. The cause of this is unknown.
-
