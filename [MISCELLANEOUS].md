@@ -68,7 +68,7 @@ Lets you play/enter any stage/mission.
 
 ### Activation
 
-Click on the **Select mission** script. It can be activated at any point in the game but it will only take effect once you enter a mission. When activated, a memory record will be created and attached to the script named **Type the mission's ID**. Click on the non-alphanumeric value to change it to the value of your choice then enter the mission in the mode of your choice.
+Click on the **Select mission** script. It can be activated at any point in the game but it will only take effect once you enter a mission. When activated, a memory record will be created and attached to the script named **Type the mission's ID**. Click on the numeric value to change it to any of the values shown in the list, then start the mission in the mode of your choice.
 
 Here's the stage/mission list and their IDs:
 
