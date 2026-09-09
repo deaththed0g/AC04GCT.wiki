@@ -45,7 +45,7 @@ You'll see that the [SELECT MISSION] script will also activate. Before starting 
 
 - Starting player placement, while fixed, will not be the same for all stages. Sometimes both players will spawn facing each other at a fixed distance, or next to each other, also at a fixed distance.
 
-- RTB lines are not functional in this mode, so be careful from exiting the combat area. If any of the players cross the outline of combat area, the winning player will be the only able to skip and either restart or exit the mission
+- RTB lines are not functional in this mode, so be careful from exiting the combat area. If any of the players cross the outline of combat area, the winning player will be the only able to skip the replay mode and either restart or exit the mission
 
 - Radio comms will not play.
 
