@@ -187,6 +187,8 @@ Here's the stage/mission list and their IDs:
 
 - [1]/[2] If this mission is selected, the script will set the mission timer to 30 minutes due to the original timer limit being very short.
 
+- [1]/[2] No background music will play in these missions.
+
 - [1]/[2]/[4]/[5] Due to incorrect graphic parameter data, the stage where this mission takes place in will rendered with some graphic glitches. Please enable the [EXTENDED MODIFICATIONS] script to fix said issues.
 
 - [3] Pressing the START button multiple times to skip the cutscene might send you to a "playable" version of said cutscene.
